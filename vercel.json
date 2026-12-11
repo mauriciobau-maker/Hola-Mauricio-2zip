@@ -2,6 +2,13 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "buildCommand": "node build-vercel.mjs",
   "outputDirectory": "public",
+    "git": {
+    "deploymentEnabled": {
+      "*": false,
+      "main": true,
+      "feat/auth-permissions-club-isolation": true
+    }
+  },
   "rewrites": [
     {
       "source": "/api/:path*",
